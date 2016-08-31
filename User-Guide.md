@@ -26,4 +26,4 @@ Welcome to the GIS wiki!
 
 # 5. Data Query
 - Data query interface: data_query.kml
-- run PHP script to generate propertyPrice.html in the server
+- run propertyPrice.php script to generate propertyPrice.html in the server
